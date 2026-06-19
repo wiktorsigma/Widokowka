@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: hsl(0, 0%, 15%);
+}
+
+.postcard {
+    position: relative;
+    width: 600px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.sky {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 65%;
+    /* TODO: background sky gradient */
+    background: #6fc7ed;
+    background: linear-gradient(180deg, rgba(111, 199, 237, 1) 5%, rgba(165, 210, 230, 1) 11%, rgba(210, 138, 22, 1) 20%, rgba(20, 183, 219, 1) 46%, rgba(22, 155, 210, 1) 50%, rgba(131, 209, 242, 1) 63%, rgba(20, 183, 219, 1) 68%, rgba(22, 155, 210, 1) 75%, rgba(113, 22, 210, 1) 85%);
+}
+
+.sun {
+    position: absolute;
+    top: 140px;
+    right: 480px;
+    width: 100px;
+    height: 100px;
+    /* TODO: sun shape and glow */
+    background: #fbf83f;
+    background: radial-gradient(circle, rgba(251, 248, 63, 1) 0%, rgba(252, 70, 107, 1) 83%);
+    border-radius: 50px;
+    /* TODO: sun color experiment */
+    box-shadow: 0px 0px 40px 40px rgba(255, 230, 153, 0.8);
+    -webkit-box-shadow: 0px 0px 40px 40px rgba(255, 230, 153, 0.8);
+    -moz-box-shadow: 0px 0px 40px 40px rgba(255, 230, 153, 0.8);
+}
+
+.hills {
+    position: absolute;
+    bottom: 30%;
+    left: -10%;
+    width: 120%;
+    height: 25%;
+    /* TODO: hills shape */
+   background: radial-gradient(
+    ellipse 120% 60% at 50% 100%,
+    rgb(45, 134, 45),
+    rgb(38, 89, 38)
+  );
+  border-radius: 50% 50% 0 0 / 30% 30% 0 0;
+
+
+
+
+
+}
+
+.water {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 32%;
+    /* TODO: water color and transparency */
+    background: linear-gradient(
+    to bottom,
+    hsla(210, 70%, 50%, 0.85),
+    hsla(210, 60%, 30%, 1)
+  );
+
+}
+
+.text-overlay {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: Georgia, serif;
+    /* TODO: text styling and shadow */
+    /* TODO: text color experiment */
+}
